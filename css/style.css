@@ -145,20 +145,16 @@ ul { padding: 0; list-style: none; }
 
 .logo { line-height: 1; }
 .logo__link { display: block; text-decoration: none; }
-.logo__img {
-  height: 34px; width: auto;
-  mix-blend-mode: multiply;   /* 画像の白い背景をヘッダーになじませる */
-}
-.logo__text { display: none; }
-/* logo.png がまだ無いときは文字のロゴを出す */
-.logo.is-missing .logo__img { display: none; }
-.logo.is-missing .logo__text {
-  display: block;
+/* 文字のロゴ（ヘッダー・フッター共通の見た目） */
+.logo__text,
+.site-footer__logo {
   color: var(--color-red);
+  font-family: var(--font-ja);
   font-weight: 900;
-  font-size: 26px;
   letter-spacing: 0.06em;
+  line-height: 1;
 }
+.logo__text { font-size: 26px; }
 
 /* ハンバーガーボタン（スマホ・iPad縦） */
 .nav-toggle {
@@ -266,10 +262,11 @@ ul { padding: 0; list-style: none; }
   margin: 56px 0 20px;
   font-size: 18px;
   font-weight: 700;
-  display: flex; align-items: center; gap: 12px;
+  display: flex; align-items: center; gap: 10px;
 }
+/* 見出しの前の飾り：縦のバー（横線だと「一」と見間違えるため） */
 .sub-title::before {
-  content: ""; width: 20px; height: 3px; background: var(--color-red); border-radius: 2px;
+  content: ""; flex: none; width: 4px; height: 1.2em; background: var(--color-red); border-radius: 2px;
 }
 
 /* =========================================================
@@ -474,10 +471,7 @@ ul { padding: 0; list-style: none; }
   border-top: 1px solid var(--color-line);
   text-align: center;
 }
-.site-footer__logo {
-  color: var(--color-red);
-  font-weight: 900; font-size: 22px; letter-spacing: 0.06em;
-}
+.site-footer__logo { font-size: 22px; }
 .site-footer__copy { margin-top: 8px; color: var(--color-muted); }
 .site-footer__copy small { font-size: 12px; }
 
@@ -537,8 +531,7 @@ ul { padding: 0; list-style: none; }
     flex-direction: column;
     padding-top: 36px; padding-bottom: 28px;
   }
-  .logo__img { height: 64px; }
-  .logo.is-missing .logo__text { font-size: 40px; }
+  .logo__text { font-size: 40px; }
 
   .nav-toggle { display: none; }
   .site-nav {
