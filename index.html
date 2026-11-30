@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>三小オヤジの会「オヤラボ」｜OYA-LABO</title>
+  <meta name="description" content="和光市立第三小学校の在校生とOBのお父さんたちが集まった地域コミュニティ「三小オヤジの会（オヤラボ）」のサイトです。">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="三小オヤジの会「オヤラボ」">
+  <meta property="og:description" content="この街で、子どもと本気で遊ぶ。">
+  <meta property="og:image" content="images/hero.jpg">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="js/main.js" defer></script>
+  <script src="js/news.js" defer></script>
+  <script src="js/reports.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へ移動</a>
+
+  <!-- ============ ヘッダー ============ -->
+  <header class="site-header" id="top">
+    <div class="site-header__inner">
+      <h1 class="logo">
+        <a href="#top" class="logo__link">
+          <!-- 差し替え：images/logo.png -->
+          <img src="images/logo.png" alt="OYA-LABO" class="logo__img" width="1000" height="214"
+               onerror="this.closest('.logo').classList.add('is-missing')">
+          <span class="logo__text" aria-hidden="true">OYA-LABO</span>
+        </a>
+      </h1>
+
+      <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false">
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__label">メニュー</span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="ページ内メニュー">
+        <ul class="site-nav__list">
+          <li><a href="#info">お知らせ</a></li>
+          <li><a href="#message">三小オヤジの会（オヤラボ）について</a></li>
+          <li><a href="#works">活動内容</a></li>
+          <li><a href="#report">活動レポート</a></li>
+          <li><a href="#company">団体情報</a></li>
+          <li><a href="#contact">お問い合わせ</a></li>
+          <li class="site-nav__blog"><a href="https://ameblo.jp/oyalabo/" target="_blank" rel="noopener">ブログ<span class="ext" aria-label="（新しいタブで開きます）">↗</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 差し替え：右端の縦書きキャッチコピー（PCのみ表示） ※文言は元サイトで要確認 -->
+  <p class="vertical-copy" aria-hidden="true">コドモはおもしろがる天才、オヤジもワクワクが止まらない。</p>
+
+  <main id="main">
+
+    <!-- ============ メインビジュアル ============ -->
+    <section class="hero" aria-label="メインビジュアル">
+      <div class="hero__media media" data-label="images/hero.jpg">
+        <!-- 差し替え：images/hero.jpg -->
+        <img src="images/hero.jpg" alt="三小まつりの夜、校庭に上がる花火" width="1800" height="1350"
+             onerror="this.parentNode.classList.add('is-missing')">
+      </div>
+      <p class="hero__copy">
+        <span>この街で、</span><span>子どもと本気で遊ぶ。</span>
+      </p>
+    </section>
+
+    <!-- ============ お知らせ ============ -->
+    <section class="section section--info" id="info" aria-labelledby="info-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-head__en">INFORMATION</p>
+          <h2 class="section-head__ja" id="info-title">お知らせ</h2>
+        </header>
+
+        <!-- お知らせは data/news.json から読み込みます（js/news.js） -->
+        <ul class="news-list" id="news-list" aria-live="polite">
+          <li class="news-list__status">読み込み中…</li>
+        </ul>
+
+        <div class="news-more">
+          <button type="button" class="btn btn--outline" id="news-more" hidden>さらに表示</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 三小オヤジの会（オヤラボ）について ============ -->
+    <section class="section section--message" id="message" aria-labelledby="message-title">
+      <div class="container container--narrow">
+        <header class="section-head">
+          <p class="section-head__en">MESSAGE</p>
+          <h2 class="section-head__ja" id="message-title"><span>オヤラボって、</span><span>こんな会です。</span></h2>
+        </header>
+
+        <p class="lead">コドモとあそびをラボる。</p>
+
+        <div class="prose">
+          <p>オヤラボは、和光市立第三小学校の在校生とOBのお父さんたちが集まった地域コミュニティです。子どもたちが遊ぶこの街で、子どものために何ができるかを、子どもたちと一緒にアソビながら考える。そんな活動を続けています。</p>
+          <p>学校・PTA・地域と連携しながら、子どもたち、保護者、地域の方々が顔の見える関係でつながれるよう、交流の場づくりに取り組んでいます。</p>
+          <p>難しいことは抜き。まずは一緒に楽しむことから。できる人が、できるときに、無理なく楽しむのがオヤラボのスタイルです。あえて「完璧」は求めず、コドモたちとも一緒につくりあげていく。そんな感じでラボラトリー（実験）していこうと思ってます。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 活動内容 ============ -->
+    <section class="section section--works" id="works" aria-labelledby="works-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-head__en">WORKS</p>
+          <h2 class="section-head__ja" id="works-title">活動内容</h2>
+        </header>
+
+        <article class="work">
+          <div class="work__media media" data-label="images/works-01.jpg">
+            <!-- 差し替え：images/works-01.jpg -->
+            <img src="images/works-01.jpg" alt="夜の学校の屋上で開いた野外映画館" width="1200" height="900" loading="lazy"
+                 onerror="this.parentNode.classList.add('is-missing')">
+          </div>
+          <div class="work__body">
+            <p class="work__num">01</p>
+            <h3 class="work__title"><span>とにかく、</span><span>やってみないと始まらない。</span></h3>
+            <p>体育館で寝てみたら、どんな感じだろう。夜の学校って、どうなってるんだろう。やってみたいことは、まずやってみる。子どもも大人も、いろんなことに挑戦して、たくさんの「できた！」を一緒に積み重ねていく。それが、わたしたちの活動の原点です。</p>
+          </div>
+        </article>
+
+        <article class="work work--reverse">
+          <div class="work__media media" data-label="images/works-02.jpg">
+            <!-- 差し替え：images/works-02.jpg -->
+            <img src="images/works-02.jpg" alt="テントが並ぶ三小まつりの校庭" width="1020" height="765" loading="lazy"
+                 onerror="this.parentNode.classList.add('is-missing')">
+          </div>
+          <div class="work__body">
+            <p class="work__num">02</p>
+            <h3 class="work__title">こんな活動をしています。</h3>
+            <p>子どもたちの「楽しい」と、地域の「つながり」を生む。年間を通じて、さまざまなイベントを企画・運営しています。</p>
+            <p class="work__action">
+              <a class="btn btn--primary" href="#report">私たちの活動</a>
+            </p>
+          </div>
+        </article>
+
+        <!-- 季節ごとの恒例行事（アメブロの記事から作成。実際の予定に合わせて直してください） -->
+        <div class="seasons">
+          <h3 class="sub-title">一年の主な活動</h3>
+          <ul class="seasons__list">
+            <li class="season season--spring">
+              <p class="season__name">春<span>3〜5月</span></p>
+              <ul class="season__events">
+                <li>夜桜ライトアップ（西門）</li>
+                <li>やきいもへの道（樹林公園ボランティア）</li>
+                <li>BBQ</li>
+              </ul>
+            </li>
+            <li class="season season--summer">
+              <p class="season__name">夏<span>6〜8月</span></p>
+              <ul class="season__events">
+                <li>水鉄砲バトル</li>
+                <li>屋上の野外映画館</li>
+                <li>夏祭りのたこ焼き屋さん</li>
+              </ul>
+            </li>
+            <li class="season season--autumn">
+              <p class="season__name">秋<span>9〜11月</span></p>
+              <ul class="season__events">
+                <li>三小まつり</li>
+                <li>三小サバイバルキャンプ</li>
+                <li>やきいもの会</li>
+              </ul>
+            </li>
+            <li class="season season--winter">
+              <p class="season__name">冬<span>12〜2月</span></p>
+              <ul class="season__events">
+                <li>手作りたこあげ</li>
+                <li>節分の豆まき</li>
+              </ul>
+            </li>
+          </ul>
+          <p class="note">※年度によって内容・時期は変わります。最新の予定は「お知らせ」をご覧ください。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 活動レポート（アメブロの記事へのリンク） ============ -->
+    <section class="section section--report" id="report" aria-labelledby="report-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-head__en">REPORT</p>
+          <h2 class="section-head__ja" id="report-title">活動レポート</h2>
+          <p class="section-head__lead">活動の様子は、メンバーがブログで紹介しています。</p>
+        </header>
+
+        <!-- 記事の一覧は data/reports.json から読み込みます（js/reports.js） -->
+        <ul class="report-list" id="report-list"></ul>
+
+        <p class="report-more">
+          <a class="btn btn--outline btn--ext" href="https://ameblo.jp/oyalabo/" target="_blank" rel="noopener">ブログをもっと見る</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ 団体情報 ============ -->
+    <section class="section section--company" id="company" aria-labelledby="company-title">
+      <div class="container container--narrow">
+        <header class="section-head">
+          <p class="section-head__en">ABOUT US</p>
+          <h2 class="section-head__ja" id="company-title"><span>お父さん、</span><span>一緒にやりませんか。</span></h2>
+        </header>
+
+        <div class="prose">
+          <p>オヤラボでは、いつでも新しい仲間を募集しています。</p>
+          <p>「子どもと一緒に何か楽しいことがしたい」「地域に知り合いを増やしたい」「自分も童心に返って遊びたい」きっかけは何でも大丈夫です。お父さんの「やってみたい」を、ここで形にしてみませんか。まずは気軽に、活動を覗きに来てください。</p>
+          <p class="note">※対象は和光市立第三小学校の在校生の保護者の方です。</p>
+        </div>
+
+        <h3 class="sub-title">団体概要</h3>
+        <table class="profile">
+          <tbody>
+            <tr><th scope="row">団体名</th><td>三小オヤジの会「オヤラボ」</td></tr>
+            <tr><th scope="row">活動分野</th><td>子どもの健全育成</td></tr>
+            <tr><th scope="row">代表</th><td>北村 秀一郎</td></tr>
+            <tr><th scope="row">発足</th><td>2008年5月14日</td></tr>
+            <tr><th scope="row">会員数</th><td>30名</td></tr>
+            <tr><th scope="row">会費</th><td>なし</td></tr>
+          </tbody>
+        </table>
+
+        <h3 class="sub-title">よくある質問</h3>
+        <div class="faq">
+          <details class="faq__item">
+            <summary>毎回参加しないとダメですか？</summary>
+            <div class="faq__answer"><p>まったく問題ありません。「できる人が、できるときに」がオヤラボのスタイルです。年に1回だけ顔を出す人も、都合がつくときだけ来る人もいます。参加できない期間があっても、誰も気にしません。</p></div>
+          </details>
+          <details class="faq__item">
+            <summary>知り合いが誰もいないのですが。</summary>
+            <div class="faq__answer"><p>みなさん最初はそうでした。むしろ、子どもがきっかけで知り合うための会です。準備をしているうちに自然と話すことになるので、気合いを入れて自己紹介する必要もありません。</p></div>
+          </details>
+          <details class="faq__item">
+            <summary>特技も体力もないのですが。</summary>
+            <div class="faq__answer"><p>必要ありません。テントを立てる人、火を見る人、写真を撮る人、ただ子どもと走り回る人。役割はいくらでもあります。「何もできないので見てるだけ」でも歓迎です。</p></div>
+          </details>
+          <details class="faq__item">
+            <summary>子どもも一緒に参加できますか？ 兄弟も大丈夫ですか？</summary>
+            <div class="faq__answer"><p>もちろんです。というより、子どもと一緒に遊ぶための会なので、ぜひ連れてきてください。未就学の弟妹も一緒で大丈夫です。</p></div>
+          </details>
+          <details class="faq__item">
+            <summary>母親は参加できますか？</summary>
+            <div class="faq__answer"><p>イベントには、お母さんもお子さんも参加できます。「オヤジの会」という名前ですが、運営メンバーがお父さん中心というだけです。</p></div>
+          </details>
+          <details class="faq__item">
+            <summary>会費なしとありますが、実費はかかりますか？</summary>
+            <div class="faq__answer"><p>会費はいただいていません。BBQなどで食材費がかかる回のみ、そのつど実費をお願いすることがあります。金額は事前にお知らせするので、内容を見てから決めていただいて大丈夫です。</p></div>
+          </details>
+          <details class="faq__item">
+            <summary>LINEオープンチャットは本名で参加ですか？</summary>
+            <div class="faq__answer"><p>ニックネームで参加できます。LINEの本アカウントの情報は相手に見えない仕組みなので、その点はご安心ください。</p></div>
+          </details>
+          <details class="faq__item">
+            <summary>途中でやめられますか？</summary>
+            <div class="faq__answer"><p>いつでも抜けられます。気が向いたらまた戻ってきてください。</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ お問い合わせ ============ -->
+    <section class="section section--contact" id="contact" aria-labelledby="contact-title">
+      <div class="container container--narrow">
+        <header class="section-head">
+          <p class="section-head__en">CONTACT</p>
+          <h2 class="section-head__ja" id="contact-title"><span>お気軽にご連絡ください。</span><span>オヤジの会への入会も</span><span>こちらから。</span></h2>
+        </header>
+
+        <div class="contact">
+          <p class="contact__action">
+            <a class="btn btn--primary btn--large" href="mailto:oyalabo@gmail.com">メールで問い合わせる</a>
+          </p>
+          <p class="contact__mail">oyalabo@gmail.com</p>
+
+          <p class="contact__note">各種イベントはLINEオープンチャット「オヤジコドモでアソボ！」からのお申し込みとなります。</p>
+
+          <!-- 差し替え：LINEオープンチャットの参加URLを href に入れ、hidden を消すと表示されます -->
+          <p class="contact__action" hidden>
+            <a class="btn btn--line btn--large" href="" target="_blank" rel="noopener">LINEオープンチャットに参加する</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ フッター ============ -->
+  <footer class="site-footer">
+    <p class="site-footer__logo">OYA-LABO</p>
+    <p class="site-footer__links">
+      <a href="https://ameblo.jp/oyalabo/" target="_blank" rel="noopener">オヤラボのブログ（アメブロ）<span aria-hidden="true">↗</span></a>
+    </p>
+    <p class="site-footer__copy"><small>&copy; 三小オヤジの会「オヤラボ」</small></p>
+  </footer>
+
+  <a href="#top" class="to-top" aria-label="ページの先頭へ戻る">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 6l-7 7 1.4 1.4L12 8.8l5.6 5.6L19 13z" fill="currentColor"/></svg>
+  </a>
+
+  <!-- お知らせの全文表示（モーダル） -->
+  <dialog class="news-modal" id="news-modal" aria-labelledby="news-modal-title">
+    <div class="news-modal__inner">
+      <button type="button" class="news-modal__close" id="news-modal-close" aria-label="閉じる">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <div class="news-meta" id="news-modal-meta"></div>
+      <h3 class="news-modal__title" id="news-modal-title"></h3>
+      <div class="news-modal__body prose" id="news-modal-body"></div>
+      <p class="news-modal__blog" id="news-modal-blog" hidden>
+        <a class="btn btn--primary btn--ext" href="" target="_blank" rel="noopener">ブログで詳しく見る</a>
+      </p>
+    </div>
+  </dialog>
+</body>
+</html>
