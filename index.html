@@ -16,11 +16,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=20261130">
 
-  <script src="js/main.js" defer></script>
-  <script src="js/news.js" defer></script>
-  <script src="js/reports.js" defer></script>
+  <script src="js/main.js?v=20261130" defer></script>
+  <script src="js/news.js?v=20261130" defer></script>
+  <script src="js/reports.js?v=20261130" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">本文へ移動</a>
@@ -56,7 +56,7 @@
     </div>
   </header>
 
-  <!-- 差し替え：右端の縦書きキャッチコピー（PCのみ表示） ※文言は元サイトで要確認 -->
+  <!-- 右端の縦書きキャッチコピー（PCのみ表示） -->
   <p class="vertical-copy" aria-hidden="true">コドモはおもしろがる天才、オヤジもワクワクが止まらない。</p>
 
   <main id="main">
@@ -65,7 +65,7 @@
     <section class="hero" aria-label="メインビジュアル">
       <div class="hero__media media" data-label="images/hero.jpg">
         <!-- 差し替え：images/hero.jpg -->
-        <img src="images/hero.jpg" alt="三小まつりの夜、校庭に上がる花火" width="1800" height="1350"
+        <img src="images/hero.jpg" alt="大きな木の下で水鉄砲バトルをする子どもたちとお父さんたち" width="1080" height="810"
              onerror="this.parentNode.classList.add('is-missing')">
       </div>
       <p class="hero__copy">
@@ -134,7 +134,7 @@
         <article class="work work--reverse">
           <div class="work__media media" data-label="images/works-02.jpg">
             <!-- 差し替え：images/works-02.jpg -->
-            <img src="images/works-02.jpg" alt="テントが並ぶ三小まつりの校庭" width="1020" height="765" loading="lazy"
+            <img src="images/works-02.jpg" alt="にぎわう三小まつりの校庭" width="1208" height="907" loading="lazy"
                  onerror="this.parentNode.classList.add('is-missing')">
           </div>
           <div class="work__body">
@@ -147,39 +147,42 @@
           </div>
         </article>
 
-        <!-- 季節ごとの恒例行事（アメブロの記事から作成。実際の予定に合わせて直してください） -->
+        <!-- 季節ごとの恒例行事（2026年度の年間予定をもとに作成） -->
         <div class="seasons">
           <h3 class="sub-title">一年の主な活動</h3>
           <ul class="seasons__list">
             <li class="season season--spring">
               <p class="season__name">春<span>3〜5月</span></p>
               <ul class="season__events">
-                <li>夜桜ライトアップ（西門）</li>
-                <li>やきいもへの道（樹林公園ボランティア）</li>
-                <li>BBQ</li>
+                <li><span class="season__month">3月</span>さくらライトアップ設置</li>
+                <li><span class="season__month">3月</span>卒業式フォトスポット設置</li>
+                <li><span class="season__month">3月</span>白子小さくらまつり</li>
+                <li><span class="season__month">4月</span>やきいもへの道（樹林公園ボランティア）</li>
+                <li><span class="season__month">5月</span>BBQ</li>
+                <li><span class="season__month">5月</span>青空串カツ</li>
               </ul>
             </li>
             <li class="season season--summer">
               <p class="season__name">夏<span>6〜8月</span></p>
               <ul class="season__events">
-                <li>水鉄砲バトル</li>
-                <li>屋上の野外映画館</li>
-                <li>夏祭りのたこ焼き屋さん</li>
+                <li><span class="season__month">6月</span>オヤラボキックオフ</li>
+                <li><span class="season__month">7月</span>水鉄砲バトル</li>
+                <li><span class="season__month">8月</span>にいくらまつり（たこ焼き）</li>
               </ul>
             </li>
             <li class="season season--autumn">
               <p class="season__name">秋<span>9〜11月</span></p>
               <ul class="season__events">
-                <li>三小まつり</li>
-                <li>三小サバイバルキャンプ</li>
-                <li>やきいもの会</li>
+                <li><span class="season__month">9月</span>三小まつり</li>
+                <li><span class="season__month">10月</span>運動会（万国旗・テント設置）</li>
+                <li><span class="season__month">11月</span>和光市市民祭（たこ焼き）</li>
               </ul>
             </li>
             <li class="season season--winter">
               <p class="season__name">冬<span>12〜2月</span></p>
               <ul class="season__events">
-                <li>手作りたこあげ</li>
-                <li>節分の豆まき</li>
+                <li><span class="season__month">1月</span>たこあげ大会</li>
+                <li><span class="season__month">2月</span>やきいもの会</li>
               </ul>
             </li>
           </ul>
@@ -232,7 +235,7 @@
           </tbody>
         </table>
 
-        <h3 class="sub-title">よくある質問</h3>
+        <h3 class="sub-title" id="faq">よくある質問</h3>
         <div class="faq">
           <details class="faq__item">
             <summary>毎回参加しないとダメですか？</summary>
@@ -272,24 +275,66 @@
 
     <!-- ============ お問い合わせ ============ -->
     <section class="section section--contact" id="contact" aria-labelledby="contact-title">
-      <div class="container container--narrow">
+      <div class="container">
         <header class="section-head">
           <p class="section-head__en">CONTACT</p>
           <h2 class="section-head__ja" id="contact-title"><span>お気軽にご連絡ください。</span><span>オヤジの会への入会も</span><span>こちらから。</span></h2>
         </header>
 
-        <div class="contact">
-          <p class="contact__action">
-            <a class="btn btn--primary btn--large" href="mailto:oyalabo@gmail.com">メールで問い合わせる</a>
-          </p>
-          <p class="contact__mail">oyalabo@gmail.com</p>
+        <!-- 目的別の3つの窓口 -->
+        <div class="contact-cards">
+          <article class="contact-card contact-card--event">
+            <p class="contact-card__label">EVENT</p>
+            <h3 class="contact-card__title">イベントに参加したい</h3>
+            <p class="contact-card__text">水鉄砲バトルやたこあげ大会など、イベントのお申し込みはLINEオープンチャット「オヤジコドモでアソボ！」から。ニックネームで参加できます。</p>
+            <!-- LINEのQRコード：images/line-qr.png を置くとPCで表示されます（無ければ何も出ません） -->
+            <figure class="contact-card__qr">
+              <img src="images/line-qr.png" alt="LINEオープンチャット「オヤジコドモでアソボ！」のQRコード" width="160" height="160" loading="lazy"
+                   onerror="this.closest('figure').remove()">
+              <figcaption>スマホで読み取って参加</figcaption>
+            </figure>
+            <!-- LINEオープンチャット「オヤジコドモでアソボ！」の参加URL -->
+            <a class="btn btn--line contact-card__btn" href="https://line.me/ti/g2/75eZCvgiTT0O4iv16LlS_1AN7WhqxZh0yu8BbQ" target="_blank" rel="noopener">LINEオープンチャットに参加</a>
+          </article>
 
-          <p class="contact__note">各種イベントはLINEオープンチャット「オヤジコドモでアソボ！」からのお申し込みとなります。</p>
+          <article class="contact-card contact-card--join">
+            <p class="contact-card__label">JOIN</p>
+            <h3 class="contact-card__title">オヤラボに入りたい</h3>
+            <p class="contact-card__text">三小の在校生の保護者の方なら、どなたでも大歓迎。会費はありません。まずは気軽にご連絡ください。</p>
+            <!-- メールの件名（data-subject）と本文のひな形（data-body）はここで変えられます -->
+            <a class="btn btn--primary contact-card__btn js-mail" href="mailto:oyalabo@gmail.com"
+               data-subject="【入会希望】オヤラボについて"
+               data-body="オヤラボへの入会について問い合わせます。
 
-          <!-- 差し替え：LINEオープンチャットの参加URLを href に入れ、hidden を消すと表示されます -->
-          <p class="contact__action" hidden>
-            <a class="btn btn--line btn--large" href="" target="_blank" rel="noopener">LINEオープンチャットに参加する</a>
+お名前：
+お子さんの学年：
+ご連絡先（電話番号など）：
+ひとこと（任意）：
+">入会について問い合わせる</a>
+          </article>
+
+          <article class="contact-card contact-card--other">
+            <p class="contact-card__label">CONTACT</p>
+            <h3 class="contact-card__title">そのほかのお問い合わせ</h3>
+            <p class="contact-card__text">地域の方、学校関係の方、取材や協力のご依頼など、こちらからどうぞ。</p>
+            <a class="btn btn--outline contact-card__btn js-mail" href="mailto:oyalabo@gmail.com"
+               data-subject="【お問い合わせ】"
+               data-body="お名前：
+ご所属（地域・学校・団体名など）：
+ご連絡先：
+お問い合わせ内容：
+">メールで問い合わせる</a>
+          </article>
+        </div>
+
+        <div class="contact-info">
+          <p class="contact-info__mail">
+            <span class="contact-info__label">メールアドレス</span>
+            <span class="contact-info__address">oyalabo@gmail.com</span>
+            <button type="button" class="copy-btn" data-copy="oyalabo@gmail.com">コピー</button>
           </p>
+          <p class="note">メンバーは仕事や子育ての合間に活動しているため、お返事まで数日いただくことがあります。</p>
+          <p class="note">参加のペースや費用については、<a href="#faq">よくある質問</a>もあわせてご覧ください。</p>
         </div>
       </div>
     </section>
@@ -315,11 +360,11 @@
         <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       </button>
       <div class="news-meta" id="news-modal-meta"></div>
+      <p class="news-when news-when--modal" id="news-modal-when" hidden></p>
       <h3 class="news-modal__title" id="news-modal-title"></h3>
+      <dl class="news-details" id="news-modal-details" hidden></dl>
       <div class="news-modal__body prose" id="news-modal-body"></div>
-      <p class="news-modal__blog" id="news-modal-blog" hidden>
-        <a class="btn btn--primary btn--ext" href="" target="_blank" rel="noopener">ブログで詳しく見る</a>
-      </p>
+      <div class="news-modal__actions" id="news-modal-actions" hidden></div>
     </div>
   </dialog>
 </body>
