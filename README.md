@@ -118,7 +118,7 @@ ruby -run -e httpd . -p 8000
 |---|---|---|
 | `images/logo.png` | ヘッダーのロゴ | ✅ 設置済み（白背景の横長ロゴ、1000×214px） |
 | `images/favicon.png` / `images/apple-touch-icon.png` | ブラウザのタブ／iPhoneのホーム画面アイコン | ✅ 設置済み（黒背景の正方形エンブレムから作成） |
-| `images/hero.jpg` | メインビジュアル | ✅ アメブロ「水と夏と親子の絆！水鉄砲バトルの一日！」（2023）の公園の写真（顔スタンプなし、1080×810px）。より大きい写真に替えるなら横 1800px 程度・横長 |
+| `images/hero.jpg` | メインビジュアル | ✅ Unsplash「桜並木を走る子ども」撮影：jcs_chen（https://unsplash.com/photos/TYvAvbvqtSQ）。Unsplash ライセンス（無料・商用可・クレジット任意）。1800×1200px |
 | `images/works-01.jpg` | 活動内容 01 の写真 | ✅ アメブロ「屋上でのスペシャル映画館の一日！」（2023） |
 | `images/works-02.jpg` | 活動内容 02 の写真 | ✅ アメブロ「三小まつり２０２５」 |
 | `images/blog/*.jpg` | 活動レポートのカード | ✅ 各アメブロ記事の写真（横 800px） |
